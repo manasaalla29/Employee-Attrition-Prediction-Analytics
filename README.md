@@ -49,12 +49,6 @@ Implemented and compared multiple classification models:
 - Random Forest  
 - Support Vector Machine (SVM)
 
-### 6. Model Evaluation
-| Model | Accuracy |
-|-------|----------|
-| Logistic Regression | 86.3% |
-| Random Forest | 84.1% |
-| **SVM** | **86.6%** |
 
 ### 7. Key Insights  
 - Employees working overtime are **twice as likely** to leave  
